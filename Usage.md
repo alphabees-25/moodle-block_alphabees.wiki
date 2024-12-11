@@ -1,5 +1,3 @@
-# Usage  
-
 The **Alphabees Moodle Plugin** enables you to integrate AI tutors seamlessly into your Moodle courses. Follow this guide to make the most of the plugin.
 
 ---
