@@ -32,7 +32,7 @@ The **Alphabees Moodle Plugin** is designed with user privacy and data security 
 - **Data in Transit**: Encrypted using **TLS 1.2+** for secure communication.
 
 ### **European Data Centers**  
-- All servers are operated by **Contabo GmbH**, located in Munich, Germany.  
+- All servers are operated by Amazon Web Services and are located in Frankfurt am Main, Germany.  
 - Data is hosted exclusively in German or other European data centers, ensuring compliance with EU data sovereignty laws.
 
 ### **Access Control**  
