@@ -7,7 +7,7 @@ Follow these simple steps to configure the **Alphabees Moodle Plugin** and get i
 ## Step 1: Set Up an API Key in the Alphabees Portal
 
 1. Go to the [Alphabees Portal](https://portal.alphabees.de) and log in.  
-2. Navigate to the **API Keys** section.  
+2. Navigate to the **API Keys** section. (Named Usage/Nutzung)  
 3. Generate a new API key:  
    - Click the **Generate Key** button.  
    - Copy the API key to your clipboard.  
